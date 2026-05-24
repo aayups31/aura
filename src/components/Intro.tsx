@@ -183,10 +183,10 @@ export function Intro({ onEnter }: {onEnter: () => void;}) {
                 aria-label="AURA"
                 className="intro-aura-script intro-aura-flow relative -mt-2 md:-mt-4 text-center px-3 md:px-6 text-[27vw] md:text-[17vw] leading-[1.06]">
                 <span className="intro-aura-wordmark">
-                  <span className="intro-aura-letter intro-aura-a1">{'\uE013'}</span>
+                  <span className="intro-aura-letter intro-aura-a1">A</span>
                   <span className="intro-aura-letter intro-aura-u">U</span>
                   <span className="intro-aura-letter intro-aura-r">R</span>
-                  <span className="intro-aura-letter intro-aura-a2">{'\uE011'}</span>
+                  <span className="intro-aura-letter intro-aura-a2">A</span>
                 </span>
               </motion.h1>
             </motion.div>

@@ -1,5 +1,5 @@
 /* @import url() FONT IMPORTS MUST ALWAYS BE AT THE VERY TOP OF THIS FILE, ABOVE THE TAILWIND IMPORTS — DO NOT DELETE THIS COMMENT */
-@import url('https://fonts.googleapis.com/css2?family=Alex+Brush&family=Allura&family=Bodoni+Moda:opsz,wght@6..96,600&family=Cormorant+Garamond:wght@500;600&family=Great+Vibes&family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=Lora:wght@500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Alex+Brush&family=Allura&family=Bodoni+Moda:opsz,wght@6..96,600&family=Cormorant+Garamond:wght@500;600&family=Great+Vibes&family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=Lora:wght@500;600&family=Splash&display=swap');
 
 /* CRITICAL: THE FOLLOWING TAILWIND IMPORTS MUST NEVER BE DELETED OR REORDERED — DO NOT DELETE THIS COMMENT */
 @import 'tailwindcss/base';
@@ -48,69 +48,61 @@
     @apply bg-white/[0.02] backdrop-blur-md border border-white/[0.05] shadow-[0_8px_32px_0_rgba(0,0,0,0.3)];
   }
   .intro-aura-script {
-    font-family: 'AuraAuroraLocal', 'Aurora', 'Aurora Regular', 'Apple Garamond', 'Baskerville', 'Cormorant Garamond', 'Instrument Serif', serif;
+    font-family: 'Splash', 'AuraAuroraLocal', 'Aurora', 'Aurora Regular', 'Apple Garamond', 'Baskerville', 'Cormorant Garamond', 'Instrument Serif', serif;
     font-style: normal;
     font-weight: 400;
-    line-height: 1.02;
-    letter-spacing: 0.004em;
+    line-height: 1.16;
+    letter-spacing: 0.01em;
     font-kerning: normal;
     font-optical-sizing: auto;
     font-feature-settings: 'kern' 1, 'liga' 1, 'calt' 1;
     text-rendering: geometricPrecision;
     text-transform: uppercase;
     text-align: center;
-    padding-top: 0.11em;
-    padding-bottom: 0.06em;
+    padding-top: 0.12em;
+    padding-bottom: 0.12em;
     margin-top: 0;
+    overflow: visible;
+    display: block;
   }
   .intro-aura-wordmark {
     display: inline-flex;
-    align-items: baseline;
-    padding-inline: 0.12em;
-    padding-top: 0.05em;
+    align-items: center;
+    justify-content: center;
+    width: fit-content;
+    margin-inline: auto;
+    transform: translateX(-2.5%);
+    padding-inline: 0.08em;
+    padding-top: 0.06em;
+    padding-bottom: 0.06em;
     overflow: visible;
     filter: drop-shadow(0 0 6px rgba(232, 168, 124, 0.42)) drop-shadow(0 0 14px rgba(199, 175, 230, 0.24));
   }
   .intro-aura-letter {
     display: inline-block;
-    line-height: 1;
+    line-height: 1.12;
+    padding-top: 0.12em;
+    margin-top: -0.12em;
+    color: #efbf9f;
+    -webkit-text-fill-color: #efbf9f;
+    background: none;
     filter: none;
     text-shadow: none;
   }
   .intro-aura-a1 {
-    font-feature-settings: 'salt' 4, 'ss04' 1, 'kern' 1, 'liga' 1, 'calt' 1;
-    margin-right: -0.025em;
-    color: #efbf9f;
-    -webkit-text-fill-color: #efbf9f;
-    background: none;
-    opacity: 1;
-    filter: none;
-    text-shadow: none;
+    font-feature-settings: 'kern' 1, 'liga' 1, 'calt' 1;
+    margin-right: -0.008em;
   }
   .intro-aura-u {
-    font-feature-settings: 'salt' 1, 'ss01' 1, 'kern' 1, 'liga' 1, 'calt' 1;
-    margin-right: -0.014em;
-    color: #efbf9f;
-    -webkit-text-fill-color: #efbf9f;
-    background: none;
-    opacity: 1;
+    font-feature-settings: 'kern' 1, 'liga' 1, 'calt' 1;
+    margin-right: -0.004em;
   }
   .intro-aura-r {
-    font-feature-settings: 'salt' 1, 'ss01' 1, 'kern' 1, 'liga' 1, 'calt' 1;
-    margin-right: -0.012em;
-    color: #efbf9f;
-    -webkit-text-fill-color: #efbf9f;
-    background: none;
-    opacity: 1;
+    font-feature-settings: 'kern' 1, 'liga' 1, 'calt' 1;
+    margin-right: -0.006em;
   }
   .intro-aura-a2 {
-    font-feature-settings: 'salt' 4, 'ss04' 1, 'kern' 1, 'liga' 1, 'calt' 1;
-    color: #efbf9f;
-    -webkit-text-fill-color: #efbf9f;
-    background: none;
-    opacity: 1;
-    filter: none;
-    text-shadow: none;
+    font-feature-settings: 'kern' 1, 'liga' 1, 'calt' 1;
   }
   .font-subtle-serif {
     font-family: 'Lora', 'Instrument Serif', serif;
@@ -118,13 +110,9 @@
     letter-spacing: 0.01em;
   }
   .intro-aura-flow {
-    color: transparent;
-    background-image: linear-gradient(118deg, #e8b089 0%, #f1c9af 46%, #dcc3ea 74%, #c8afe6 100%);
-    background-size: 100% 100%;
-    background-position: center;
-    background-repeat: no-repeat;
-    -webkit-background-clip: text;
-    background-clip: text;
+    color: #efbf9f;
+    -webkit-text-fill-color: #efbf9f;
+    background: none;
     text-shadow: none;
     filter: none;
     animation: none;
