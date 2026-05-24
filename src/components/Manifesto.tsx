@@ -144,7 +144,7 @@ export function Manifesto() {
           
             <div className="absolute top-0 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-aura-amber/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
             <h3
-            className="text-2xl md:text-3xl font-serif mb-4 bg-gradient-to-br from-aura-pearl to-aura-amber bg-clip-text text-transparent"
+            className="text-[2rem] md:text-[3.15rem] font-subtle-serif mb-4 bg-gradient-to-br from-aura-pearl to-aura-amber bg-clip-text text-transparent"
             style={{
               filter: 'drop-shadow(0 0 15px rgba(232, 168, 124, 0.2))'
             }}>

@@ -75,9 +75,10 @@ export function CreativeWorlds() {
     () => setActive((i) => (i - 1 + total) % total),
     [total]
   );
+
   return (
-    <section id="worlds" className="relative py-24 md:py-32 overflow-hidden bg-aura-black">
-      <div className="max-w-7xl mx-auto px-6 md:px-12 mb-14">
+    <section id="worlds" className="relative py-24 md:py-32 overflow-hidden">
+      <div className="relative z-10 max-w-7xl mx-auto px-6 md:px-12 mb-14">
         <motion.h2
           initial={{
             opacity: 0,
@@ -127,7 +128,7 @@ export function CreativeWorlds() {
       </div>
 
       {/* Cinematic 16:9 viewer with side-arrow controls */}
-      <div className="max-w-7xl mx-auto px-6 md:px-12">
+      <div className="relative z-10 max-w-7xl mx-auto px-6 md:px-12">
         <div className="relative">
           {/* Left arrow — overlaid on card edge */}
           <button

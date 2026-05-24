@@ -1,5 +1,5 @@
 /* @import url() FONT IMPORTS MUST ALWAYS BE AT THE VERY TOP OF THIS FILE, ABOVE THE TAILWIND IMPORTS — DO NOT DELETE THIS COMMENT */
-@import url('https://fonts.googleapis.com/css2?family=Alex+Brush&family=Allura&family=Great+Vibes&family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Alex+Brush&family=Allura&family=Bodoni+Moda:opsz,wght@6..96,600&family=Cormorant+Garamond:wght@500;600&family=Great+Vibes&family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=Lora:wght@500;600&display=swap');
 
 /* CRITICAL: THE FOLLOWING TAILWIND IMPORTS MUST NEVER BE DELETED OR REORDERED — DO NOT DELETE THIS COMMENT */
 @import 'tailwindcss/base';
@@ -7,6 +7,24 @@
 @import 'tailwindcss/utilities';
 
 /* END TAILWIND IMPORTS — ALL OTHER CSS MUST GO BELOW THIS LINE */
+
+@font-face {
+  font-family: 'AuraAuroraLocal';
+  src:
+    url('/fonts/Aurora-Regular.woff2') format('woff2'),
+    url('/fonts/Aurora-Regular.woff') format('woff'),
+    url('/fonts/Aurora-Regular.otf') format('opentype'),
+    url('/fonts/aurora.otf') format('opentype'),
+    local('Aurora'),
+    local('Aurora Regular'),
+    local('Aurora-Regular'),
+    local('AURORA Regular'),
+    local('aurora regular'),
+    local('Aurora Script'),
+    local('Aurora Pro');
+  font-style: normal;
+  font-weight: 400;
+}
 
 @layer base {
   html {
@@ -30,24 +48,86 @@
     @apply bg-white/[0.02] backdrop-blur-md border border-white/[0.05] shadow-[0_8px_32px_0_rgba(0,0,0,0.3)];
   }
   .intro-aura-script {
-    font-family: 'Allura', 'Great Vibes', 'Alex Brush', cursive;
+    font-family: 'AuraAuroraLocal', 'Aurora', 'Aurora Regular', 'Apple Garamond', 'Baskerville', 'Cormorant Garamond', 'Instrument Serif', serif;
     font-style: normal;
     font-weight: 400;
-    line-height: 0.92;
-    letter-spacing: 0.012em;
-    text-transform: none;
+    line-height: 1.02;
+    letter-spacing: 0.004em;
+    font-kerning: normal;
+    font-optical-sizing: auto;
+    font-feature-settings: 'kern' 1, 'liga' 1, 'calt' 1;
+    text-rendering: geometricPrecision;
+    text-transform: uppercase;
     text-align: center;
+    padding-top: 0.11em;
+    padding-bottom: 0.06em;
+    margin-top: 0;
+  }
+  .intro-aura-wordmark {
+    display: inline-flex;
+    align-items: baseline;
+    padding-inline: 0.12em;
+    padding-top: 0.05em;
+    overflow: visible;
+    filter: drop-shadow(0 0 6px rgba(232, 168, 124, 0.42)) drop-shadow(0 0 14px rgba(199, 175, 230, 0.24));
+  }
+  .intro-aura-letter {
+    display: inline-block;
+    line-height: 1;
+    filter: none;
+    text-shadow: none;
+  }
+  .intro-aura-a1 {
+    font-feature-settings: 'salt' 4, 'ss04' 1, 'kern' 1, 'liga' 1, 'calt' 1;
+    margin-right: -0.025em;
+    color: #efbf9f;
+    -webkit-text-fill-color: #efbf9f;
+    background: none;
+    opacity: 1;
+    filter: none;
+    text-shadow: none;
+  }
+  .intro-aura-u {
+    font-feature-settings: 'salt' 1, 'ss01' 1, 'kern' 1, 'liga' 1, 'calt' 1;
+    margin-right: -0.014em;
+    color: #efbf9f;
+    -webkit-text-fill-color: #efbf9f;
+    background: none;
+    opacity: 1;
+  }
+  .intro-aura-r {
+    font-feature-settings: 'salt' 1, 'ss01' 1, 'kern' 1, 'liga' 1, 'calt' 1;
+    margin-right: -0.012em;
+    color: #efbf9f;
+    -webkit-text-fill-color: #efbf9f;
+    background: none;
+    opacity: 1;
+  }
+  .intro-aura-a2 {
+    font-feature-settings: 'salt' 4, 'ss04' 1, 'kern' 1, 'liga' 1, 'calt' 1;
+    color: #efbf9f;
+    -webkit-text-fill-color: #efbf9f;
+    background: none;
+    opacity: 1;
+    filter: none;
+    text-shadow: none;
+  }
+  .font-subtle-serif {
+    font-family: 'Lora', 'Instrument Serif', serif;
+    font-weight: 500;
+    letter-spacing: 0.01em;
   }
   .intro-aura-flow {
     color: transparent;
-    background-image: linear-gradient(115deg, #e8a87c 0%, #f2efe9 20%, #fff6ec 30%, #e8a87c 48%, #7e67b3 64%, #e8a87c 82%, #f2efe9 100%);
-    background-size: 200% 100%;
-    background-position: 0% 0%;
-    background-repeat: repeat;
+    background-image: linear-gradient(118deg, #e8b089 0%, #f1c9af 46%, #dcc3ea 74%, #c8afe6 100%);
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
     -webkit-background-clip: text;
     background-clip: text;
-    text-shadow: 0 0 16px rgba(232, 168, 124, 0.5), 0 0 30px rgba(232, 168, 124, 0.26);
-    animation: aura-flow 7.5s linear infinite;
+    text-shadow: none;
+    filter: none;
+    animation: none;
   }
   /* Hide scrollbar utility for horizontal carousels */
   .no-scrollbar::-webkit-scrollbar {
@@ -62,6 +142,10 @@
     position: relative;
     display: inline-block;
     font-style: italic;
+    line-height: 1.08;
+    padding-bottom: 0.14em;
+    margin-bottom: -0.14em;
+    overflow: visible;
     color: transparent;
     background-image: linear-gradient(115deg, #e8a87c 0%, #f2efe9 20%, #fff6ec 30%, #e8a87c 48%, #7e67b3 64%, #e8a87c 82%, #f2efe9 100%);
     background-size: 200% 100%;
@@ -137,14 +221,12 @@
   }
 
   .cursor-fog-layer {
-    --fog-x: 50vw;
-    --fog-y: 50vh;
     background:
-      radial-gradient(380px circle at var(--fog-x) var(--fog-y), rgba(232, 168, 124, 0.18) 0%, rgba(232, 168, 124, 0.1) 30%, rgba(232, 168, 124, 0) 70%),
-      radial-gradient(420px circle at calc(var(--fog-x) - 120px) calc(var(--fog-y) + 80px), rgba(126, 103, 179, 0.12) 0%, rgba(126, 103, 179, 0.06) 38%, rgba(126, 103, 179, 0) 72%);
+      radial-gradient(380px circle at var(--fog-x, 50vw) var(--fog-y, 50vh), rgba(232, 168, 124, 0.18) 0%, rgba(232, 168, 124, 0.1) 30%, rgba(232, 168, 124, 0) 70%),
+      radial-gradient(420px circle at calc(var(--fog-x, 50vw) - 120px) calc(var(--fog-y, 50vh) + 80px), rgba(126, 103, 179, 0.12) 0%, rgba(126, 103, 179, 0.06) 38%, rgba(126, 103, 179, 0) 72%);
     filter: blur(24px) saturate(115%);
-    opacity: 0.82;
   }
+
 }
 
 @keyframes aura-flow {
@@ -153,6 +235,36 @@
   }
   100% {
     background-position: 200% 0;
+  }
+}
+
+@keyframes intro-letter-grain {
+  0% {
+    background-position: center, 0 0, 0 0;
+  }
+  50% {
+    background-position: center, -6px 5px, 7px -4px;
+  }
+  100% {
+    background-position: center, 5px -3px, -5px 4px;
+  }
+}
+
+@keyframes intro-aura-flow {
+  0% {
+    background-position: 12% 45%;
+  }
+  25% {
+    background-position: 42% 55%;
+  }
+  50% {
+    background-position: 78% 48%;
+  }
+  75% {
+    background-position: 44% 42%;
+  }
+  100% {
+    background-position: 12% 45%;
   }
 }
 

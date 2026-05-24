@@ -109,7 +109,31 @@ export function Intro({ onEnter }: {onEnter: () => void;}) {
           
           </motion.div>
 
-          <div className="absolute inset-0 pointer-events-none bg-[radial-gradient(ellipse_at_center,transparent_35%,rgba(6,6,10,0.85)_100%)]" />
+          <motion.p
+          initial={{
+            opacity: 0,
+            y: 10
+          }}
+          animate={{
+            opacity: 1,
+            y: 0
+          }}
+          exit={{
+            opacity: 0,
+            y: -10
+          }}
+          transition={{
+            duration: 1.4,
+            ease: CINEMATIC_EASE,
+            delay: 1.6
+          }}
+          className="font-sans relative z-10 -mt-16 md:-mt-24 mb-10 md:mb-14 text-xs md:text-sm uppercase tracking-[0.5em] text-aura-pearl/55"
+          style={{
+            textShadow: '0 0 30px rgba(232, 168, 124, 0.4)'
+          }}>
+          
+            The cinematic network
+          </motion.p>
 
           {/* Calligraphy wordmark with painterly write-on */}
           <div className="relative z-10 w-full flex justify-center select-none">
@@ -156,37 +180,17 @@ export function Intro({ onEnter }: {onEnter: () => void;}) {
                   delay: 0.45,
                   ease: [0.2, 0.9, 0.2, 1]
                 }}
-                className="intro-aura-script intro-aura-flow relative text-center px-4 md:px-8 text-[38vw] md:text-[26vw] leading-[0.88] -translate-x-[2.4%] md:-translate-x-[1.8%]">
-                Aura
+                aria-label="AURA"
+                className="intro-aura-script intro-aura-flow relative -mt-2 md:-mt-4 text-center px-3 md:px-6 text-[27vw] md:text-[17vw] leading-[1.06]">
+                <span className="intro-aura-wordmark">
+                  <span className="intro-aura-letter intro-aura-a1">{'\uE013'}</span>
+                  <span className="intro-aura-letter intro-aura-u">U</span>
+                  <span className="intro-aura-letter intro-aura-r">R</span>
+                  <span className="intro-aura-letter intro-aura-a2">{'\uE011'}</span>
+                </span>
               </motion.h1>
             </motion.div>
           </div>
-
-          <motion.p
-          initial={{
-            opacity: 0,
-            y: 10
-          }}
-          animate={{
-            opacity: 1,
-            y: 0
-          }}
-          exit={{
-            opacity: 0,
-            y: -10
-          }}
-          transition={{
-            duration: 1.4,
-            ease: CINEMATIC_EASE,
-            delay: 1.6
-          }}
-          className="font-sans relative z-10 mt-4 md:mt-6 text-xs md:text-sm uppercase tracking-[0.5em] text-aura-pearl/55"
-          style={{
-            textShadow: '0 0 30px rgba(232, 168, 124, 0.4)'
-          }}>
-          
-            The cinematic network
-          </motion.p>
 
           <motion.div
           initial={{

@@ -217,10 +217,10 @@ export function ForClients() {
           }}
           className="group relative p-10 bg-aura-black/60 hover:bg-aura-black/40 transition-colors duration-500">
           
-            <div className="flex items-start gap-4 mb-3">
-              <div className="w-1.5 h-1.5 rounded-full bg-aura-amber mt-3 shadow-[0_0_12px_rgba(232,168,124,0.8)]" />
+            <div className="flex items-center gap-4 mb-3">
+              <div className="w-1.5 h-1.5 rounded-full bg-aura-amber shadow-[0_0_12px_rgba(232,168,124,0.8)]" />
               <h3
-              className="text-2xl font-serif bg-gradient-to-br from-aura-pearl to-aura-amber/80 bg-clip-text text-transparent"
+              className="text-[2rem] md:text-[2.35rem] font-subtle-serif bg-gradient-to-br from-aura-pearl to-aura-amber/80 bg-clip-text text-transparent"
               style={{
                 filter: 'drop-shadow(0 0 15px rgba(232, 168, 124, 0.15))'
               }}>
@@ -258,7 +258,7 @@ export function ForClients() {
           className="text-center flex flex-col items-center">
           
             <p
-            className="font-serif text-3xl md:text-4xl mb-2 bg-gradient-to-r from-aura-amber to-aura-pearl bg-clip-text text-transparent"
+            className="font-subtle-serif text-[3.25rem] md:text-[4.2rem] mb-2 bg-gradient-to-r from-aura-amber to-aura-pearl bg-clip-text text-transparent"
             style={{
               filter: 'drop-shadow(0 0 20px rgba(232, 168, 124, 0.3))'
             }}>
